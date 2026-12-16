@@ -48,4 +48,4 @@ Kubernetes · Helm · Terraform · ArgoCD · GitHub Actions · GCP · AWS · Azu
 
 ## Find me
 
-[LinkedIn](https://www.linkedin.com/in/karthik-raja)
+[LinkedIn](https://www.linkedin.com/in/karthik-raja-0556851b5/)
