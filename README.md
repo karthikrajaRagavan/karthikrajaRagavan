@@ -1,16 +1,19 @@
-# Karthik Raja Ragavan
+# Karthik Ragavan
 
-I design and build AI agents and the platforms around them: agent orchestration, tool safety, data products, and the
-cloud plumbing that lets them run in production on GCP, AWS and Azure.
+**Principal AI Scientist · AI/ML Architect** · Bengaluru, India
 
-## What I work on
+I take AI from problem to production and own it end to end: architecture, reliability targets, and the trade-offs
+between cost and latency. My work covers agentic systems, multi-tenant retrieval, model serving and the platform
+engineering that keeps them running, including in regulated banking and fintech.
 
-- **AI agents that are safe to put in front of users.** Approvals and limits are enforced in code and in the tools,
-  not left to the prompt.
-- **Measuring before deciding.** Cost, latency and quality are measured with a small harness before a design is
-  chosen.
-- **Platform foundations.** Service-to-service authentication without long-lived keys, CI/CD, and deployment that a
-  team can operate.
+## Focus
+
+- **Agentic systems:** Google ADK, LangChain and LangGraph, MCP and A2A, with approvals and limits enforced in code
+  and in the tools, not left to the prompt.
+- **Retrieval:** multi-tenant RAG, hybrid search (vector plus BM25, rank fusion, reranking), PostgreSQL with pgvector.
+- **Models:** tiered LLM and SLM strategy, fine-tuning (LoRA, QLoRA), GPU serving with vLLM, and evaluation with
+  ground truth and LLM-as-judge.
+- **Production:** SLO-driven design, Kubernetes, Terraform, GitOps and observability across GCP, AWS and Azure.
 
 ## Selected projects
 
@@ -22,7 +25,18 @@ cloud plumbing that lets them run in production on GCP, AWS and Azure.
 | [voice-agent-starter](https://github.com/karthikrajaRagavan/voice-agent-starter) | A minimal voice-in, text-out agent: the browser records a turn, the server transcribes it, and an agent with tools streams back the answer. |
 | [Retail_Insights_Assistant](https://github.com/karthikrajaRagavan/Retail_Insights_Assistant) | A multi-agent system for retail sales analytics: natural-language questions to SQL to insights, with guardrails. Google ADK, DuckDB. |
 
+## Research and recognition
+
+- *Mind the Gaps: A Hybrid OCR-LLM Architecture for Advanced Document Extraction*. Layout-aware OCR combined with LLM
+  validation. Manuscript in preparation.
+- Explainable AI and applied reinforcement learning research for fintech and healthcare. First Prize, Fiddler.ai XAI
+  Research Competition (2022).
+
 ## Tools I use most
 
-Python · FastAPI · Google ADK · Gemini · dbt · Databricks · DuckDB · React and TypeScript · Docker and Kubernetes ·
-GCP · AWS · Azure
+Python · FastAPI · PyTorch · Google ADK · LangGraph · vLLM · PostgreSQL and pgvector · dbt · Databricks · Kafka ·
+Kubernetes · Terraform · ArgoCD · GCP · AWS · Azure
+
+## Find me
+
+[LinkedIn](https://www.linkedin.com/in/karthik-raja)
