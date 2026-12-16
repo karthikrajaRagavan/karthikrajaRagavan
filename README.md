@@ -36,10 +36,15 @@ engineering that keeps them running, including in regulated banking and fintech.
 
 ## Community and events
 
-- Meta Developer Circles challenge
-- PyTorch Conference India
-- AWS AI Conclave, Bangalore
-- Presented an enterprise GenAI platform in 30+ executive showcases
+Events and workshops I have taken part in:
+
+- **Red Hat, llm-d:** distributed LLM inference on Kubernetes
+- **Google Cloud, Vertex AI:** building and serving models and agents on Vertex AI
+- **Meta Developer Circles:** agentic AI workshop and developer challenge
+- **PyTorch Conference India**
+- **AWS AI Conclave, Bangalore**
+
+I have also presented an enterprise GenAI platform in 30+ executive showcases.
 
 ## Tools I use most
 
