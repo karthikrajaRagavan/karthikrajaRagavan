@@ -13,7 +13,9 @@ engineering that keeps them running, including in regulated banking and fintech.
 - **Retrieval:** multi-tenant RAG, hybrid search (vector plus BM25, rank fusion, reranking), PostgreSQL with pgvector.
 - **Models:** tiered LLM and SLM strategy, fine-tuning (LoRA, QLoRA), GPU serving with vLLM, and evaluation with
   ground truth and LLM-as-judge.
-- **Production:** SLO-driven design, Kubernetes, Terraform, GitOps and observability across GCP, AWS and Azure.
+- **Infrastructure as code:** Terraform for cloud resources, Helm charts and ArgoCD GitOps for Kubernetes releases,
+  and CI/CD with GitHub Actions and Jenkins.
+- **Production:** SLO-driven design, load testing, disaster recovery and observability across GCP, AWS and Azure.
 
 ## Selected projects
 
@@ -32,10 +34,17 @@ engineering that keeps them running, including in regulated banking and fintech.
 - Explainable AI and applied reinforcement learning research for fintech and healthcare. First Prize, Fiddler.ai XAI
   Research Competition (2022).
 
+## Community and events
+
+- Meta Developer Circles challenge
+- PyTorch Conference India
+- AWS AI Conclave, Bangalore
+- Presented an enterprise GenAI platform in 30+ executive showcases
+
 ## Tools I use most
 
 Python · FastAPI · PyTorch · Google ADK · LangGraph · vLLM · PostgreSQL and pgvector · dbt · Databricks · Kafka ·
-Kubernetes · Terraform · ArgoCD · GCP · AWS · Azure
+Kubernetes · Helm · Terraform · ArgoCD · GitHub Actions · GCP · AWS · Azure
 
 ## Find me
 
