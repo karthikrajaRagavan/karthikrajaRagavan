@@ -1,6 +1,6 @@
 # Karthik Ragavan
 
-**Principal AI Scientist · AI/ML Architect** · Bengaluru, India
+**Principal AI Scientist · AI/ML Architect** · 
 
 I take AI from problem to production and own it end to end: architecture, reliability targets, and the trade-offs
 between cost and latency. My work covers agentic systems, multi-tenant retrieval, model serving and the platform
